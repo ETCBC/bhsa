@@ -1,4 +1,4 @@
-# Biblia Hebraica Stuttgartensia (Amstelodamensis)
+# Biblia Hebraica Stuttgartensia Amstelodamensis
 
 [![SWH](https://archive.softwareheritage.org/badge/origin/https://github.com/ETCBC/bhsa/)](https://archive.softwareheritage.org/browse/origin/https://github.com/ETCBC/bhsa/)
 [![DOI](https://zenodo.org/badge/104559294.svg)](https://zenodo.org/badge/latestdoi/104559294)
